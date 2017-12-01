@@ -6,6 +6,8 @@ YES
 - 每个部分的最后一个 commit 的 long msg 中给出复现成果步骤。
 - 避免重复劳动
   - 讲的时候不用重复敲或者粘贴 diff 了，搞出一堆错误来！直接展示 git diff （未来是动态 diff ）然后我只负责念 commit msg
+    - 重点倒不是静态还是动态，重点是用户不能只看 diff ，必须要能看到上下文的全部，
+    - 所以直接给用户看 github desktop 中的 diff 文件是不行的
   - 视频文字稿，100% 由 git 仓库生成。
 - 我的最大工作量最成了仔细拆分 commit 了。Cool
 

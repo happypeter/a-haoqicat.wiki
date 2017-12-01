@@ -19,3 +19,13 @@ YES
 - 比较长的开场白可以写到 doc 中
 - 嗯，其实每个部分的小 commit 也一样可以不写 long msg ，只写个 id
   - 然后都到 doc 中去找详细文字介绍
+
+### 每个 commit 的格式
+
+- 只写 short msg ，这个就是这个 commit 的 id
+  - 例如 'Git reset' ，转换为 id 的时候会变成 'Git reset'.toLowerCase().replace(' ', '-')
+- 详细信息一律写到 doc/ 中
+  - 写成类似 json 格式，以 id 为每个单元的 key
+- 这样，每次去浏览 git commit 的时候，就同时能看到本次改版内容和解释性文字了。
+  - 当然这不是主要目的
+  - 主要目的还是，数据无冗余，各种格式任意转换。

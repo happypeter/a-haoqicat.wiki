@@ -1,5 +1,5 @@
 # 能否把一切都写入 Git ？
-
+YES
 - 章节标题，小节标题，部分标题都可以写成 git commit 的 short msg
 - 每一部分的内容拆分成多个 commit ，每个 commit 的 short msg 是这一步的任务。
 - 每个 commit 的 long msg 中写这部分的文字稿

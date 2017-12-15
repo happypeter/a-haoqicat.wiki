@@ -40,6 +40,17 @@ YES
   - 视频文字稿，100% 由 git 仓库生成。
 - 我的最大工作量最成了仔细拆分 commit 了。Cool
 
+### 慎重思考放弃 mongodb
+
+- https://www.youtube.com/watch?v=uWTMEDEPw8c
+  - everything is in git: https://jamstack.org/resources/
+  - 任意增减网站组件，项目可以托管到 github pages
+    - JWT token 作为所有组成部分的通用身份识别系统
+  - 所有的 smash magzine 的评论都是保存到 git 中
+  - 内容保存到 git 中，可以很方便的让他人参与到内容修改中，netlifycms
+  - 所有内容又都是 prebuild 然后 cdn 发布的，所以会 blazing fast
+  - search 功能可以参考 gitbook 的实现，也是预编译的，所以超级快
+
 
 ### 小节的开场白
 

@@ -51,6 +51,15 @@ YES
   - 所有内容又都是 prebuild 然后 cdn 发布的，所以会 blazing fast
   - search 功能可以参考 gitbook 的实现，也是预编译的，所以超级快
 
+### 全面倒向 git
+
+- https://github.com/gatsbyjs/gatsby/blob/master/docs/docs/plugins.md
+  - 项目都有 docs 文件夹，这个也算项目标配了
+  - 而我的 haoqicat 课程案例也也可用 docs 文件夹
+  - 每次做 commit 之前，先做一个 docs commit ，commit 后也做一个
+  - 这样，我就可以用程序来生成我的全部文档了，包括源码中也保留了一份文档
+
+
 
 ### 小节的开场白
 

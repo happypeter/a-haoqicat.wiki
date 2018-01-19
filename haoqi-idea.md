@@ -14,7 +14,6 @@
 - 小盒子虽然是大盒子的一个步骤，但也要尽量能解耦，能复用
 - 设计上，也可以考虑盒子套盒子的形式来表示一套课程
 
-
 ### 关于文字稿的数据存放格式的思考
 
 - 肯定不存放为 markdown 格式，而要存储为数据库字段
@@ -32,6 +31,8 @@
   - 最近的内容，会由代码做自由的格式处理（尤其是 git commit 的 hash ，会处理出比较复杂的格式），但是最终也会 render 成静态 html (当然是具有很大 spa 动效的，类似 gatsby) 然后显示。
 - 整个课程的心脏依然是 git
   - 文字稿中的每一个 git commit 都能随时转换成各种格式
+    - https://github.com/happypeter/onestep/commit/c72a849c1bdcc3fc4d2a9f951e4218131c4a25c7#diff-b975f76b2cdbf0cfc24cd838017c7449
+      - github 上的一个 diff 的链接，是可以精确到这个 diff 的特定一个文件的
     - 纯 diff
     - diff 效果的全文
     - 类似嵌入了 codesanbox 或者 codepen 那样的可以编辑的效果
